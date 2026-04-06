@@ -27,7 +27,7 @@ const Header = () => {
             <NavLink to="/posts" className="hover:bg-gray-100">
               Posts
             </NavLink>
-            <NavLink to="/users" className="hover:bg-gray-100">
+            <NavLink to="/users" onClick={()=>toast("Wow users button clicked!!!")} className="hover:bg-gray-100">
               Users
             </NavLink>
           </nav>
