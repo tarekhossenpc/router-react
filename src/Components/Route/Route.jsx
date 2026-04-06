@@ -4,6 +4,8 @@ import Root from "../Root/Root";
 import Home from "../Home/Home";
 import Blogs from "../Blogs/Blogs";
 import About from "../About/About";
+import Posts from "../Posts/Posts";
+import Users from "../Users/Users";
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -22,6 +24,14 @@ export const router = createBrowserRouter([
       {
         path: "about",
         Component: About,
+      },
+      {
+        path: "posts",
+        Component: Posts,
+      },
+      {
+        path: "users",
+        Component: Users,
       },
     ],
   },

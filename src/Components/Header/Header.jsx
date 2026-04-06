@@ -24,6 +24,12 @@ const Header = () => {
             <NavLink to="/about" className="hover:bg-gray-100">
               About
             </NavLink>
+            <NavLink to="/posts" className="hover:bg-gray-100">
+              Posts
+            </NavLink>
+            <NavLink to="/users" className="hover:bg-gray-100">
+              Users
+            </NavLink>
           </nav>
           {/* button */}
           <button className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-green-200 ">
