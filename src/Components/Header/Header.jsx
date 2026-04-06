@@ -1,14 +1,21 @@
 import React from "react";
 import { NavLink } from "react-router";
+import { toast } from "react-toastify";
+const notify = () =>{
 
+  toast("WoW So Easy!!!!")
+  
+}
 const Header = () => {
+  
+  
   return (
     <div>
       <header className="bg-blue-200 text-white ">
         <div className="max-w-7xl mx-auto px-4 py-2 shadow-md flex justify-between ">
           <h1 className="text-2xl font-bold text-green-500">My App</h1>
           <nav className="flex space-x-5 items-center text-red-500">
-            <NavLink to="/" className="hover:bg-gray-100">
+            <NavLink to="/" onClick={notify} className="hover:bg-gray-100">
               HOME
             </NavLink>
             <NavLink to="/blog" className="hover:bg-gray-100">
